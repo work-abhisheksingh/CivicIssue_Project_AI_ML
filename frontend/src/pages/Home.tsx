@@ -7,7 +7,7 @@ const Home: React.FC = () => {
     <div className="home">
       <div className="hero-section">
         <h1 className="hero-title">नगर समस्या प्रबंधन</h1>
-        <h2 className="hero-title-english">Civic Issue Management System</h2>
+        <h2 className="hero-title-english">Civic Issue Management</h2>
         <p className="hero-subtitle">
           AI/ML-powered platform for reporting and managing civic issues in India
           <br />
