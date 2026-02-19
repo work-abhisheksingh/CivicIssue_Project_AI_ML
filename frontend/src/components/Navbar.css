@@ -1,0 +1,116 @@
+.navbar {
+  background: #ffffff;
+  color: #1a1a1a;
+  padding: 1rem 0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(to right, #FF9933 0%, #FFFFFF 50%, #138808 100%) 1;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.98);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-brand::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(to bottom, #FF9933, #FFFFFF, #138808);
+  border-radius: 4px 0 0 4px;
+}
+
+.navbar-brand:hover {
+  background: linear-gradient(135deg, rgba(255, 153, 51, 0.1), rgba(19, 136, 8, 0.1));
+  transform: translateY(-1px);
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 0.5rem;
+}
+
+.navbar-menu a {
+  color: #4a5568;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  padding: 0.625rem 1.25rem;
+  border-radius: 8px;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.navbar-menu a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background: linear-gradient(to right, #FF9933, #138808);
+  transition: width 0.3s ease;
+}
+
+.navbar-menu a:hover {
+  color: #1a1a1a;
+  background: rgba(255, 153, 51, 0.08);
+}
+
+.navbar-menu a:hover::after {
+  width: 80%;
+}
+
+.navbar-menu a.active {
+  color: #138808;
+  background: rgba(19, 136, 8, 0.1);
+  font-weight: 600;
+}
+
+.navbar-menu a.active::after {
+  width: 80%;
+  background: #138808;
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .navbar-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+}

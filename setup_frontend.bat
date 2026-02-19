@@ -1,0 +1,9 @@
+@echo off
+echo Setting up Frontend...
+cd frontend
+call npm install
+echo Frontend setup complete!
+echo.
+echo To run the frontend, use:
+echo   cd frontend
+echo   npm start
